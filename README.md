@@ -171,7 +171,7 @@ snowflake_ECOM_pr/
 ├── dbt_project.yml
 └── README.md
 ```
-
+```
 **Note:** This structure represents the current state of the project. New models, tests, macros, and configurations will be added as the project evolves.
 ```
 
