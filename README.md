@@ -26,7 +26,6 @@ This project is developed primarily for learning purposes, with an emphasis on u
 | Snowflake | Cloud Data Warehouse |
 | dbt Core | Data Transformation and Modeling |
 | SQL | Data Manipulation and Transformation |
-| Python | Supporting data preparation and automation (if needed) |
 | Git & GitHub | Version Control and Project Documentation |
 
 ## Architecture
@@ -132,39 +131,48 @@ Planned dbt tests include:
 ## Project Structure
 
 ```text
-sales-data-warehouse/
+## Current Project Structure
+
+```text
+snowflake_ECOM_pr/
 │
-├── data/
-│   └── raw/
+├── .venv312/
 │
-├── models/
-│   ├── staging/
-│   │   ├── sources.yml
-│   │   └── stg_sales.sql
-│   │
-│   ├── intermediate/
-│   │
-│   └── marts/
-│       ├── core/
-│       │   ├── fact_sales.sql
-│       │   ├── dim_customers.sql
-│       │   ├── dim_products.sql
-│       │   └── dim_dates.sql
-│       │
-│       └── schema.yml
+├── analyses/
 │
-├── seeds/
-│
-├── tests/
+├── logs/
 │
 ├── macros/
 │
+├── models/
+│   ├── example/
+│   │   ├── my_first_dbt_model.sql
+│   │   ├── my_second_dbt_model.sql
+│   │   └── schema.yml
+│   │
+│   ├── marts/
+│   │   └── fct_daily_order_revenue.sql
+│   │
+│   ├── staging/
+│   │
+│   └── sources.yml
+│
+├── seeds/
+│
 ├── snapshots/
 │
+├── target/
+│
+├── tests/
+│   ├── .gitkeep
+│   └── snowflake.yml
+│
+├── .gitignore
 ├── dbt_project.yml
-├── packages.yml
-├── README.md
-└── .gitignore
+└── README.md
+```
+
+**Note:** This structure represents the current state of the project. New models, tests, macros, and configurations will be added as the project evolves.
 ```
 
 *Note: This is the planned project structure and may evolve during development.*
